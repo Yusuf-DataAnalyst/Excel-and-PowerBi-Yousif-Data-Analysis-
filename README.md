@@ -29,6 +29,9 @@ Key Insights & Visuals
 Tools Used
 • Power BI (Data Modeling, Basic DAX, and Dashboard Design)
 
+Preview 
+![FreelanceDashboard](freelanceDashboard.png) 
+
 
 
 
