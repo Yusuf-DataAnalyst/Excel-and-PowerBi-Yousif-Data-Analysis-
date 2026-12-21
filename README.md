@@ -1,4 +1,4 @@
-# Excel And Power Bi Products 
+# Excel And Power Bi Projects
 It is a repository for Excel and Power Bi projects that I have done within the framework of data analysis. 
 
 
