@@ -2,7 +2,7 @@
 It is a repository for Excel and Power Bi projects that I have done within the framework of data analysis. 
 
 
-Global Freelancers Data Cleaning & Analysis
+## Global Freelancers Data Cleaning & Analysis
 ​In this Excel project, I took a messy dataset of global freelancers and turned it into a clean, easy-to-read dashboard.
   
 ​What I did:
